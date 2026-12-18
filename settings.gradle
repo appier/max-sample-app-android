@@ -1,0 +1,3 @@
+rootProject.name='appier-android-ads-sample'
+
+include ':appier-ads-sample'

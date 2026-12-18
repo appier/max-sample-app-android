@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Appier Publisher Service</string>
+    <string name="sdk_source">Appier SDK source: %1$s</string>
+</resources>

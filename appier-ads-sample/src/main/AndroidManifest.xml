@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- For Appier SDK -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Required for displaying floating window -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:enableOnBackInvokedCallback="true"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <activity android:name=".activity.BaseActivity" android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".MainActivity"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activity.mediation.applovin.AppLovinInterstitialActivity" android:screenOrientation="portrait"/>
+        <activity android:name=".activity.mediation.applovin.AppLovinBannerBasicActivity" android:screenOrientation="portrait"/>
+        <activity android:name=".activity.mediation.applovin.AppLovinBannerListActivity" android:screenOrientation="portrait"/>
+        <activity android:name=".activity.mediation.applovin.AppLovinBannerFloatingWindowActivity" android:screenOrientation="portrait"/>
+        <activity android:name=".activity.mediation.applovin.AppLovinNativeBasicActivity" android:screenOrientation="portrait"/>
+        <activity android:name=".activity.mediation.applovin.AppLovinNativeListActivity" android:screenOrientation="portrait"/>
+        <activity android:name=".activity.mediation.applovin.AppLovinNativeFloatingWindowActivity" android:screenOrientation="portrait"/>
+
+        <!-- For the backward compatibility of Android P -->
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+
+    </application>
+
+</manifest>
