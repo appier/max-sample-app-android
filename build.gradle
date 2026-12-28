@@ -17,6 +17,11 @@ allprojects {
     repositories {
         google()
         mavenCentral()
+        // Appier pre-release builds
+        maven {
+            url 'https://central.sonatype.com/repository/maven-snapshots/'
+            content { includeGroup 'com.appier' }
+        }
     }
 }
 
