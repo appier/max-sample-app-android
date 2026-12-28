@@ -7,10 +7,19 @@ It uses:
 | Component | Version |
 | --- | --- |
 | AppLovin MAX SDK | 13.7.1 |
-| Appier Ads SDK (`com.appier:ads-android`) | 2.4.0 |
-| Appier AppLovin mediation adapter | 2.4.0 (bundled in `appier-ads-sample/libs/`) |
+| Appier Ads SDK (`com.appier:ads-android`) | 2.4.1-release.1-SNAPSHOT |
+| Appier AppLovin mediation adapter (`com.appier:applovin-mediation`) | 2.4.1-release.1-SNAPSHOT |
 
-The adapter is a pre-release build of 2.4.0. It is bundled as an AAR until 2.4.0 is published to Maven Central.
+Both Appier versions are pre-release builds of 2.4.1. They come from the Maven Central snapshots repository, which is set in the root `build.gradle`:
+
+```groovy
+maven {
+    url 'https://central.sonatype.com/repository/maven-snapshots/'
+    content { includeGroup 'com.appier' }
+}
+```
+
+To use these builds in your own app, add the same repository and the two Appier dependencies from `appier-ads-sample/build.gradle`.
 
 ## Requirements
 
