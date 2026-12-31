@@ -37,8 +37,8 @@ dependencies {
     implementation 'com.applovin:applovin-sdk:13.7.1'
 
     // Appier Ads SDK
-    implementation 'com.appier:ads-android:2.4.1-release.1-SNAPSHOT'
+    implementation 'com.appier:ads-android:2.4.1'
 
     // Appier AppLovin mediation adapter
-    implementation 'com.appier:applovin-mediation:2.4.1-release.1-SNAPSHOT'
+    implementation 'com.appier:applovin-mediation:2.4.1'
 }
